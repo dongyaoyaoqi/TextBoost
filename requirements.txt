@@ -1,0 +1,2 @@
+# TextBoost 仅使用 Python 标准库，无需安装任何第三方依赖。
+# 要求：Windows 10/11 + Python 3.8+（64 位）
